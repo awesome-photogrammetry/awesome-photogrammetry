@@ -163,6 +163,7 @@ See also:
 * [Awesome 3D Reconstruction](https://github.com/openMVG/awesome_3DReconstruction_list) [![GitHub stars](https://img.shields.io/github/stars/openMVG/awesome_3DReconstruction_list.svg?style=social&label=Star&maxAge=2592000)](https://github.com/openMVG/awesome_3DReconstruction_list/)
 * [Awesome Point Cloud Analysis](https://github.com/Yochengliu/awesome-point-cloud-analysis) [![GitHub stars](https://img.shields.io/github/stars/Yochengliu/awesome-point-cloud-analysis.svg?style=social&label=Star&maxAge=2592000)](https://github.com/Yochengliu/awesome-point-cloud-analysis/)
 * [Photogrammetry-Guide](https://github.com/mikeroyal/Photogrammetry-Guide) [![GitHub stars](https://img.shields.io/github/stars/mikeroyal/Photogrammetry-Guide.svg?style=social&label=Star&maxAge=2592000)](https://github.com/mikeroyal/Photogrammetry-Guide)
+* [Awesome SfM](https://github.com/GDAOSU/awesome-sfm) [![GitHub stars](https://img.shields.io/github/stars/GDAOSU/awesome-sfm.svg?style=social&label=Star&maxAge=2592000)](https://github.com/GDAOSU/awesome-sfm)
 
 ## License
 
