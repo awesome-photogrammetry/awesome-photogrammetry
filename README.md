@@ -101,6 +101,7 @@ Source: [Photogrammetry](https://ethz.ch/content/dam/ethz/special-interest/baug/
 * [Bundle adjustment in the large](https://grail.cs.washington.edu/projects/bal/) - Bundle adjustment data sets for five different scenes (2010)
 * [ETH3D](https://www.eth3d.net/) - Multi-view stereo benchmark with high-resolution images and accurate ground truth (2017)
 * [Hessigheim 3D (H3D) benchmark](https://ifpwww.ifp.uni-stuttgart.de/benchmark/hessigheim/default.aspx) - Benchmark on semantic segmentation of high-resolution 3D point clouds and textured meshes (2021)
+* [HSRD-100](https://huggingface.co/datasets/digitalrealitylab/HSRD-100) - Full-body photogrammetry captures of 10 people in 10 poses, with source images, RealityCapture data and reference meshes, CC BY 4.0 (2025)
 * [Tanks and Temples](https://www.tanksandtemples.org/) - Benchmark for image-based 3D reconstruction with realistic indoor and outdoor scenes (2017)
 
 ## Journals
