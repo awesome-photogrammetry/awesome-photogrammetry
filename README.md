@@ -38,6 +38,7 @@ Source: [Photogrammetry](https://ethz.ch/content/dam/ethz/special-interest/baug/
 
 * ![Commercial Software][Money Icon] [3DF Zephyr](https://www.3dflow.net/3df-zephyr-photogrammetry-software/) - Photogrammetry software for automatic 3D reconstruction from photos
 * ![Commercial Software][Money Icon] [Agisoft Metashape](https://www.agisoft.com) - Process digital images and generate 3D spatial data
+* ![Commercial Software][Money Icon] [AvanSys Desktop](https://avansys.com.ar/desktop) - Desktop software for agricultural drone imagery: orthomosaics, elevation models, contour lines and prescription maps
 * ![Commercial Software][Money Icon] [Beholder Desktop](https://beholder.vision/desktop) - Easy to use photogrammetry software, free for personal, non-commercial use. Also available as a SaaS.
 * ![Commercial Software][Money Icon] [ContextCapture](https://www.bentley.com/software/contextcapture/) - Produce 3D models of existing conditions from photographs and/or point clouds
 * ![Open-Source Software][OSS Icon] [Meshroom](https://alicevision.org)[![GitHub stars](https://img.shields.io/github/stars/alicevision/Meshroom.svg?style=social&label=Star&maxAge=2592000)](https://GitHub.com/alicevision/Meshroom) - A user-friendly 3D Computer Vision software
